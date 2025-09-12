@@ -4,8 +4,13 @@ As noted in the (small) footnotes, the attribution for the images is: Starting t
 
 <img alt="A screen shot of the program. The display area is covered with about 200 hat-shaped 13-sided tiles in 4 different colors. A footnote to the window provides attribution information for the starting pattern." src="https://github.com/ghrgriner/progress-tiles/blob/main/example_1/ex1_100_100.png" width="400">
 
-<img alt="A screen shot of the program. The display area is covered with about 200 hat-shaped 13-sided tiles in 4 different colors. A footnote to the window provides attribution information for the starting pattern." src="https://github.com/ghrgriner/progress-tiles/blob/main/example_1/ex1_99_100.png" width="400">
+<img alt="A screen shot of the program after the program receives the message that 1/100 of the work has been completed.
+Two of the approximately 200 tiles are now transparent. The transparent tiles are on the image border." src="https://github.com/ghrgriner/progress-tiles/blob/main/example_1/ex1_99_100.png" width="400">
 
-<img alt="A screen shot of the program. The display area is covered with about 200 hat-shaped 13-sided tiles in 4 different colors. A footnote to the window provides attribution information for the starting pattern." src="https://github.com/ghrgriner/progress-tiles/blob/main/example_1/ex1_25_100.png" width="400">
+<img alt="A screen shot of the program after the program receives the message that 75/100 of the work has been completed.
+About 50 of the approximately 200 original tiles are not yet transparent. All tiles on the image border are transparent.
+The background image is an enlarged photo of the night sky with an inset of the moon in the bottom left." width="400">
 
-<img alt="A screen shot of the program. The display area is covered with about 200 hat-shaped 13-sided tiles in 4 different colors. A footnote to the window provides attribution information for the starting pattern." src="https://github.com/ghrgriner/progress-tiles/blob/main/example_1/ex1_0_100.png" width="400">
+<img alt="A screen shot of the program after the program receives the message that all of the work has been completed.
+All of the tiles covering the background photo are transparent and the background photo is now fully visible. The
+application title bar, border, and attribution footnote are still visible." src="https://github.com/ghrgriner/progress-tiles/blob/main/example_1/ex1_0_100.png" width="400">
