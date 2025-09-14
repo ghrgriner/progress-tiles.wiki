@@ -12,6 +12,8 @@ As noted in the (small) footnotes, the attribution for the images is: Starting t
 
 <img alt="A screen shot of the program after the program receives the message that all of the work has been completed. All of the tiles covering the background photo are transparent and the background photo is now fully visible. The application title bar, border, and attribution footnote are still visible." src="https://github.com/ghrgriner/progress-tiles/blob/main/example_1/ex1_0_100.png" width="400">
 
+We also have created coordinate files for other selected tiles in the 'hat-family' (e.g., see Figure 2.3 in [1] for a description of this family). These include the degenerate cases of the comet and chevron. We do not include screenshots here, however.
+
 ## Example 2
 
 Example 2 is a larger example of the 'hat' tiles by the same authors as program 1. Here, we also illustrate the behavior of the program when the display window aspect ratio does not match that of the tile canvas. In the first example, the display window is the same aspect ratio and all tiles are shown, except for the 1% that are transparent. In the second example, the width is much less, so only the left-most portion of the image from the first window is shown. Note that here the image is in front of a puce background instead of a picture from the Hubble telescope.
@@ -28,3 +30,7 @@ As noted in the (small) footnotes, the attribution for the images is: Starting t
 Example 3 illustrates a tiling pattern where the 'stop' state of the tiles is an opaque color rather than transparent. This is the image displayed with 50% of the work done, and 50% of the tiles are changed to a shade of green instead of red.
 
 <img alt="A screen shot of the program. The display area is covered with 90 full or partial hexagonal tiles. The starting color for the tiles are different shades of red and the stopping color for the tiles are different shades of green. 50% of the tiles have a green shade, which include all of the border tiles. Unlike the previous images, there is no attribution footnote." src="https://github.com/ghrgriner/progress-tiles/blob/main/example_3/ex3_50_100.png" width="300">
+
+# References
+[1] Smith D, Myers JS, Kaplan CS, Goodman-Strauss C. An aperiodic monotile. Combinatorial Theory, 4(1):1-91.
+
