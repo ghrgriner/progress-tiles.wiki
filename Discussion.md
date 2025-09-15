@@ -17,6 +17,7 @@ This simple app has several limitations:
 - `show_progress.py` is configured by changing parameters in the file itself, rather than via command-line arguments or menus. There are a few settings that are read from the file that stores the tile coordinates also.
 - `show_progress.py` is designed for use on POSIX systems. At the very least, it will block and wait for the FIFO writer to connect on a Windows system. We have not provided any installation package / guidance for this program on Windows. The other Python programs that generate the coordinate files can be run on both *nix and Windows environments, but we haven't tested the latter.
 - The example hats-in-turtles and turtles-in-hats tilings of [2] that we provide are incomplete. That is, they have not been cropped or rotated and cropped so that no background is visible.
+- We haven't formally packaged this app or identified dependencies. The installation instructions are 'create an environment with GTK v4.0 and libadwaita v1.0 are available'.
 
 ## References
 [1] Smith D, Myers JS, Kaplan CS, Goodman-Strauss C. An aperiodic monotile. Combinatorial Theory, 4(1):1-91.
