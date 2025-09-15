@@ -43,6 +43,19 @@ The attribution for the second image is the same as the first with the addition:
 
 <img alt="A screen shot of the program. The display area is covered with about 300 identical tiles. The straight edges of the polygons are now replaced with curves that bend alternatingly inward and outward on each edge. About one-seventh of the starting tiles are colored purple, and the remainder are grey. A footnote to the window provides attribution information for the starting pattern." src="https://github.com/ghrgriner/progress-tiles/blob/main/example_4/ex4_curved.png" width="400">
 
+Two more incomplete tilings are provided. They are incomplete in the sense that the user may want to crop or crop-and-rotate the images
+so that no tile-less margin is visible. These illustrate the hats-in-turtles and turtles-in-hats tilings described in [2].
+
+The attribution for the third image is the same as the first with the addition: The Tile(1,1) tiles are replaced by turtles surrounded by hats.
+
+The attribution for the fourth image is the same as the first with the addition: The Tile(1,1) tiles are replaced by hats surrounded by turtles.
+
+<img alt="A screen shot of the program. The display area is covered with about 300 tiles in 'turtle' and 'hat' shapes. Individual purple 'turtle' tiles are surrounded by six or seven grey 'hat' tiles.  The tile area is not cropped and the tile arrangement is an approximate rotated square where the edges are rotated slightly counter-clockwise (perhaps 15 degrees) compared to the Tile(1,1) images. A footnote to the window provides attribution information for the starting pattern." src="https://github.com/ghrgriner/progress-tiles/blob/main/example_4/ex4_turtles_in_hats.png" width="400">
+
+<img alt="A screen shot of the program. The display area is covered with about 300 tiles in 'turtle' and 'hat' shapes. Individual purple 
+'hat' tiles are surrounded by six or seven grey 'turtle' tiles. The tile area is not cropped and the tile arrangement is an approximate rotated square where the edges are rotated slightly clockwise (perhaps 15 degrees) compared to the Tile(1,1) images. A footnote to the window provides attribution information for the starting pattern." src="https://github.com/ghrgriner/progress-tiles/blob/main/example_4/ex4_hats_in_turtles.png" width="400">
+
+
 # References
 [1] Smith D, Myers JS, Kaplan CS, Goodman-Strauss C. An aperiodic monotile. Combinatorial Theory, 4(1):1-91.
 
