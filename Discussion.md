@@ -1,6 +1,6 @@
 ## Hat and Spectre Tilings
 
-The coordinate files and programs that generate them for the Smith et al [1-2] hat and spectre tiles might be of interest even to those users not interested in the program that treats the tiling as 'progress bars' or puzzles to be disassembled / assembled.
+The coordinate files and programs that generate them for the Smith et al [1-2] hat and spectre tiles might be of interest even to those users not interested in using the tilings as 'progress bars' or puzzles to be disassembled / assembled.
 
 Smith, et al have provided apps (for the [hat](https://cs.uwaterloo.ca/~csk/hat/app.html) and [spectre](https://cs.uwaterloo.ca/~csk/spectre/app.html)) that can generate large tilings for these tiles. These tilings can be saved as SVG files, and the users could extract the vertex coordinates from these files. This can be done for larger patches of tiles that we implemented.  However, the 'hat' app only creates tilings for the 'hat' tile, i.e. the `Tile(1, sqrt(3))` tile, but does not allow the user to easily create tilings for other `Tile(a,b)` tiles, whereas our program does. For example, users looking to recreate [the animated GIF](https://cs.uwaterloo.ca/~csk/hat/examples/animation.gif) of the authors would probably find it easier to start with our program.
 
