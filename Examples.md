@@ -32,7 +32,8 @@ Example 3 illustrates a tiling pattern where the 'stop' state of the tiles is an
 <img alt="A screen shot of the program. The display area is covered with 90 full or partial hexagonal tiles. The starting color for the tiles are different shades of red and the stopping color for the tiles are different shades of green. 50% of the tiles have a green shade, which include all of the border tiles. Unlike the previous images, there is no attribution footnote." src="https://github.com/ghrgriner/progress-tiles/blob/main/example_3/ex3_50_100.png" width="300">
 
 ## Example 4
-A starting tiling pattern of about 300 monochiral Tile(1,1) tiles from the authors of [2]. A variant is also shown where the straight polygon edges are replaced with alternating inward and outward curves.
+
+These tilings are based on a starting tiling pattern of about 300 monochiral Tile(1,1) tiles from the authors of [2]. A variant is also shown where the straight polygon edges are replaced with alternating inward and outward curves.
 
 As noted in the small footnote in the screenshot, the attribution for the first image is: Starting tile pattern based on an aperiodic Tile(1,1) tiling in [patch.png](https://cs.uwaterloo.ca/~csk/spectre/examples/patch.png) by David Smith, Joseph Samuel Myers, Craig S. Kaplan, and Chaim Goodman-Strauss, used under [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/) / The cropping and colors differ from the original.
 
