@@ -11,8 +11,11 @@ It is likely also easier for users who wish to visualize patches with other 'Spe
 Of course, any cases where we suggest our program is easier only refers to manipulation of those tile patches where we have already described which edges are shared between tiles.
 
 ## Limitations
-This simple app has several limitations: [TBD]
+This simple app has several limitations:
 
+- The file containing the tiling coordinates read by `show_progress.py` is a bit unwieldy. For example, it contains one row per tile, but the first row is also used to communicate settings that don't change by tile (e.g., like the overall image width and height).
+- `show_progress.py` is configured by changing parameters in the file itself, rather than via command-line arguments or menus. There are a few settings that are read from the file that stores the tile coordinates also.
+- `show_progress.py` is designed for use on POSIX systems. At the very least, it will block and wait for the FIFO writer to connect on a Windows system. We have not provided any installation package / guidance for this program on Windows. The other Python programs that generate the coordinate files can be run on both *nix and Windows environments, but we haven't tested the latter.
 
 ## References
 [1] Smith D, Myers JS, Kaplan CS, Goodman-Strauss C. An aperiodic monotile. Combinatorial Theory, 4(1):1-91.
