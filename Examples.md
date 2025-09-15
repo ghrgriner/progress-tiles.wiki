@@ -26,7 +26,7 @@ As noted in the small footnote in the screenshot, the attribution for the images
 ## Example 3
 Example 3 illustrates a tiling pattern where the 'stop' state of the tiles is an opaque color rather than transparent. This is the image displayed with 50% of the work done, and 50% of the tiles are changed to a shade of green instead of red.
 
-<img alt="A screen shot of the program. The display area is covered with 90 full or partial hexagonal tiles. The starting color for the tiles are different shades of red and the stopping color for the tiles are different shades of green. 50% of the tiles have a green shade, which include all of the border tiles. Unlike the previous images, there is no attribution footnote." src="https://github.com/ghrgriner/progress-tiles/blob/main/example_3/ex3_50_100.png" width="300">
+[![A screen shot of the program. The display area is covered with 90 full or partial hexagonal tiles. The starting color for the tiles are different shades of red and the stopping color for the tiles are different shades of green. 50% of the tiles have a green shade, which include all of the border tiles. Unlike the previous images, there is no attribution footnote.](https://github.com/ghrgriner/progress-tiles/blob/main/example_3/ex3_50_100_thumb.png)](https://github.com/ghrgriner/progress-tiles/blob/main/example_3/ex3_50_100.png)
 
 ## Example 4
 
