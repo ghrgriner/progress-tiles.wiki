@@ -32,11 +32,15 @@ Example 3 illustrates a tiling pattern where the 'stop' state of the tiles is an
 <img alt="A screen shot of the program. The display area is covered with 90 full or partial hexagonal tiles. The starting color for the tiles are different shades of red and the stopping color for the tiles are different shades of green. 50% of the tiles have a green shade, which include all of the border tiles. Unlike the previous images, there is no attribution footnote." src="https://github.com/ghrgriner/progress-tiles/blob/main/example_3/ex3_50_100.png" width="300">
 
 ## Example 4
-A starting tiling pattern of about 300 monochiral Tile(1,1) tiles from the authors of [2].
+A starting tiling pattern of about 300 monochiral Tile(1,1) tiles from the authors of [2]. A variant is also shown where the straight polygon edges are replaced with alternating inward and outward curves.
 
-As noted in the small footnote in the screenshot, the attribution for the image is: Starting tile pattern based on an aperiodic Tile(1,1) tiling in [patch.png](https://cs.uwaterloo.ca/~csk/spectre/examples/patch.png) by David Smith, Joseph Samuel Myers, Craig S. Kaplan, and Chaim Goodman-Strauss, used under [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/) / The cropping and colors differ from the original.
+As noted in the small footnote in the screenshot, the attribution for the first image is: Starting tile pattern based on an aperiodic Tile(1,1) tiling in [patch.png](https://cs.uwaterloo.ca/~csk/spectre/examples/patch.png) by David Smith, Joseph Samuel Myers, Craig S. Kaplan, and Chaim Goodman-Strauss, used under [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/) / The cropping and colors differ from the original.
+
+The attribution for the second image is the same as the first with the addition: Polygon edges have been replaced with alternating inward and outward curves to create a tile that only admits monochiral tilings.
 
 <img alt="A screen shot of the program. The display area is covered with about 300 identical 13-sided polygonal tiles. About one-seventh of the starting tiles are colored purple, and the remainder are grey. A footnote to the window provides attribution information for the starting pattern." src="https://github.com/ghrgriner/progress-tiles/blob/main/example_4/ex4_100_100.png" width="400">
+
+<img alt="A screen shot of the program. The display area is covered with about 300 identical tiles. The straight edges of the polygons are now replaced with curves that bend alternatingly inward and outward on each edge. About one-seventh of the starting tiles are colored purple, and the remainder are grey. A footnote to the window provides attribution information for the starting pattern." src="https://github.com/ghrgriner/progress-tiles/blob/main/example_4/ex4_curved.png" width="400">
 
 # References
 [1] Smith D, Myers JS, Kaplan CS, Goodman-Strauss C. An aperiodic monotile. Combinatorial Theory, 4(1):1-91.
