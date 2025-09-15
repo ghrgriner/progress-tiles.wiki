@@ -32,7 +32,7 @@ Example 3 illustrates a tiling pattern where the 'stop' state of the tiles is an
 
 ## Example 4
 
-These tilings are based on a starting tiling pattern of about 300 monochiral Tile(1,1) tiles from the authors of [2]. A variant is also shown where the straight polygon edges are replaced with alternating inward and outward curves.
+These tilings are based on a starting tiling pattern of about 300 monochiral Tile(1,1) tiles from the authors of [2]. Periodic tilings are possible if reflections are permitted. If they are forbidden 'by fiat', only aperiodic monochiral tilings can occur. The Tile(1,1) tiles can have straight polygon edges modified so that the periodic tilings are not possible even if not forbidden. The tile arrangement in spectre tilings often use the 'by fiat' tiles, presumably for ease of understanding.
 
 As noted in the small footnote in the screenshot, the attribution for the first image is: Starting tile pattern based on an aperiodic Tile(1,1) tiling in [patch.png](https://cs.uwaterloo.ca/~csk/spectre/examples/patch.png) by David Smith, Joseph Samuel Myers, Craig S. Kaplan, and Chaim Goodman-Strauss, used under [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/) / The cropping and colors differ from the original.
 
